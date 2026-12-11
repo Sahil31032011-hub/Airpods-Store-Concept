@@ -1,7 +1,4 @@
 import { defineConfig } from 'vite';
 
-export default defineConfig({
-  server: {
-    allowedHosts: true,
-  },
-});
+// Keep Vite's default host allowlist. Avoid exposing the dev server to arbitrary hosts.
+export default defineConfig({});
